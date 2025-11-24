@@ -1,0 +1,3 @@
+Written Analysis
+
+The coefficients learned by logistic regression indicate the relative influence of each feature on the probability of predicting the positive class. A positive coefficient means that increasing the feature increases the probability of the positive outcome, while a negative coefficient suggests the opposite. Strong positive or negative coefficients represent higher feature importance. Regularization helps shrink less relevant coefficients to support interpretability and generalization. Examining coefficients provides insight into the relationships among features and the target, which is critical in many real-world applications.

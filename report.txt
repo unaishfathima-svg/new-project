@@ -1,0 +1,13 @@
+Text-based Report
+
+Dataset Generation and Preprocessing:
+- Dataset of 150 samples and 5 features generated using sklearn's make_classification.
+- Data normalized. Split: 80% train, 20% test.
+
+Performance Metrics (Custom, Sklearn):
+- Accuracy (Custom): 1.00
+- ROC AUC (Custom): 1.00
+- Accuracy (Sklearn): 1.00
+- ROC AUC (Sklearn): 1.00
+
+Hyperparameter: Default sklearn settings; custom uses learning rate 0.1, 1000 epochs.
